@@ -1,0 +1,119 @@
+vboxuser@ubuntu26:~/Documents/linux_tasks$ ^C
+vboxuser@ubuntu26:~/Documents/linux_tasks$ mkdir task3
+vboxuser@ubuntu26:~/Documents/linux_tasks$ cd task3
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3$ mkdir working shared private
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3$ cd working
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/working$ nano working
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/working$ nano working
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/working$ ld
+/usr/bin/x86_64-linux-gnu-ld.bfd: no input files
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/working$ ls
+participants.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/working$ nano participants.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/working$ sort participants.txt
+Boris
+Elena
+Georgi
+Maria
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/working$ nano participants.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/working$ sort participants.txt
+Anna
+Boris
+Elena
+Georgi
+Maria
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/working$ cp -v participants.txt ~/Documents/linux_tasks/task3/shared/club_list.txt
+'participants.txt' -> '/home/vboxuser/Documents/linux_tasks/task3/shared/club_list.txt'
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/working$ ls -l
+total 4
+-rw-rw-r-- 1 vboxuser vboxuser 30 Nov 27 07:35 participants.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/working$ chmod
+error: the following required arguments were not provided:
+  <MODE>
+  <FILE>...
+
+Usage: chmod [OPTION]... MODE[,MODE]... FILE...
+       chmod [OPTION]... OCTAL-MODE FILE...
+       chmod [OPTION]... --reference=RFILE FILE...
+
+For more information, try '--help'.
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/working$ chmod 644 club_list.txt
+chmod: cannot access 'club_list.txt': No such file or directory
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/working$ cd ..
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3$ cd shared
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/shared$ chmod 644 club_list.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/shared$ cp -v club_list.txt ~/Documents/linux_tasks/task3/private/club_backup.txt
+'club_list.txt' -> '/home/vboxuser/Documents/linux_tasks/task3/private/club_backup.txt'
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/shared$ cd ..
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3$ cd private
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/private$ chmod 600 club_list.txtchmod: cannot access 'club_list.txt': No such file or directory
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/private$ chmod 600 club_backup.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/private$ ls -l
+total 4
+-rw------- 1 vboxuser vboxuser 30 Nov 27 07:47 club_backup.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/private$ cd ...
+bash: cd: ...: No such file or directory
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/private$ cd ..
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3$ cd shared
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/shared$ ls -l
+total 4
+-rw-r--r-- 1 vboxuser vboxuser 30 Nov 27 07:36 club_list.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/shared$ cd ..
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3$ cd working
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/working$ nano participatns.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/working$ nano participants.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/working$ cp -v participants.txt ~/Documents/linux_tasks/task3/shared/club_list_updated.txt
+'participants.txt' -> '/home/vboxuser/Documents/linux_tasks/task3/shared/club_list_updated.txt'
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/working$ cd ..
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3$ cd shared
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/shared$ chmod 644 club_list_updated.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/shared$ ls -l
+total 8
+-rw-r--r-- 1 vboxuser vboxuser 30 Nov 27 07:36 club_list.txt
+-rw-r--r-- 1 vboxuser vboxuser 43 Nov 27 07:50 club_list_updated.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/shared$ rm club_list.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/shared$ mv club_list_updated.txt club_list.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/shared$ ls
+club_list.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/shared$ ls -l
+total 4
+-rw-r--r-- 1 vboxuser vboxuser 43 Nov 27 07:50 club_list.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/shared$ cd ..
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3$ cd private
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/private$ ls -l
+total 4
+-rw------- 1 vboxuser vboxuser 30 Nov 27 07:47 club_backup.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/private$ sort 
+club_backup
+
+sort 
+cd
+fg
+
+f
+
+
+
+^Z
+[1]+  Stopped                    sort
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/private$ sort club_backup.txt
+Anna
+Boris
+Elena
+Georgi
+Maria
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/private$ cd ..
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3$ cd shared
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/shared$ sort club_list.txt
+Anna
+Boris
+Elena
+Georgi
+Maria
+Petya
+Viktor
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3/shared$ cd ..
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3$ touch input2.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task3$ cd ..
+vboxuser@ubuntu26:~/Documents/linux_tasks$ 
+

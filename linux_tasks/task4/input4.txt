@@ -1,0 +1,120 @@
+vboxuser@ubuntu26:~/Documents/linux_tasks$ mkdir task4
+vboxuser@ubuntu26:~/Documents/linux_tasks$ cd task4
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4$ mkdir incoming teams archive temp
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4$ nano incoming
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4$ cd incoming
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/incoming$ nano incoming
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/incoming$ nano blue_draft.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/incoming$ nano incoming
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/incoming$ ls
+blue_draft.txt  green_draft.txt  incoming
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/incoming$ rm incoming
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/incoming$ ls
+blue_draft.txt  green_draft.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/incoming$ nano green_draft.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/incoming$ sort blue_draft.txt
+Ani
+Boris
+Elena
+Maria
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/incoming$ sort green_draft.txt
+
+Denis
+Georgi
+Petya
+Viktor
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/incoming$ cp -v blue_draft.txt ~/Documents/linux_tasks/task4/archive/blue_original.txt
+'blue_draft.txt' -> '/home/vboxuser/Documents/linux_tasks/task4/archive/blue_original.txt'
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/incoming$ cp -v green_draft.txt ~/Documents/linux_tasks/task4/archive/green_original.txt
+'green_draft.txt' -> '/home/vboxuser/Documents/linux_tasks/task4/archive/green_original.txt'
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/incoming$ cd ..
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4$ cd archive
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/archive$ chmod 600 green_original.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/archive$ chmod 600 blue_original.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/archive$ ls -l
+total 8
+-rw------- 1 vboxuser vboxuser 22 Nov 27 08:02 blue_original.txt
+-rw------- 1 vboxuser vboxuser 27 Nov 27 08:03 green_original.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/archive$ cd ..
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4$ cd incoming
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/incoming$ cp -v green_draft.txt ~/Documents/linux_tasks/task4/teams/green.txt
+'green_draft.txt' -> '/home/vboxuser/Documents/linux_tasks/task4/teams/green.txt'
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/incoming$ cp -v blue_draft.txt ~/Documents/linux_tasks/task4/teams/blue.txt
+'blue_draft.txt' -> '/home/vboxuser/Documents/linux_tasks/task4/teams/blue.txt'
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/incoming$ cd ..
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4$ cd teams
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/teams$ nano blue.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/teams$ nano green.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/teams$ sort blue.txt
+Ani
+Boris
+Maria
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/teams$ sort green.txt
+Denis
+Elena
+Georgi
+Petya
+Viktor
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/teams$ chmod 644 blue.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/teams$ chmod 644 green.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/teams$ ls -l
+total 8
+-rw-r--r-- 1 vboxuser vboxuser 16 Nov 27 08:06 blue.txt
+-rw-r--r-- 1 vboxuser vboxuser 32 Nov 27 08:06 green.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/teams$ chmod u-6 g-4 o-0 green.txt
+chmod: cannot access 'g-4': No such file or directory
+chmod: cannot access 'o-0': No such file or directory
+chmod: invalid digit found in string
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/teams$ chmod g-4 green.txt
+chmod: invalid digit found in string
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/teams$ chmod g:4 green.txt
+chmod: invalid digit found in string
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/teams$ chmod 640 green.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/teams$ ls -l
+total 8
+-rw-r--r-- 1 vboxuser vboxuser 16 Nov 27 08:06 blue.txt
+-rw-r----- 1 vboxuser vboxuser 32 Nov 27 08:06 green.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/teams$ cd ..
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4$ cd incoming
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/incoming$ ls
+blue_draft.txt  green_draft.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/incoming$ rmdir blue_draft.txt
+rmdir: failed to remove 'blue_draft.txt': Not a directory
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/incoming$ rm blue_draft.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/incoming$ rm green_draft.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/incoming$ ls
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/incoming$ cd ..
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4$ cd temp\
+> no
+bash: cd: tempno: No such file or directory
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4$ cd temp
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/temp$ ls
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4/temp$ cd ..
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4$ rmdir temp incoming
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4$ ld
+/usr/bin/x86_64-linux-gnu-ld.bfd: no input files
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4$ ls
+archive  teams
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4$ ls -R
+.:
+archive  teams
+
+./archive:
+blue_original.txt  green_original.txt
+
+./teams:
+blue.txt  green.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4$ sort archive/blue_original.txt
+Ani
+Boris
+Elena
+Maria
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4$ sort archive/green_original.txt 
+Denis
+Georgi
+Petya
+Viktor
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4$ touch input4.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task4$ cd ..
+vboxuser@ubuntu26:~/Documents/linux_tasks$ 
+

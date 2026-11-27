@@ -1,0 +1,41 @@
+vboxuser@ubuntu26:~$ ls
+Desktop  Documents  Downloads  Music  Pictures  Public  Templates  Videos  snap
+vboxuser@ubuntu26:~$ cd Documents
+vboxuser@ubuntu26:~/Documents$ mkdir linux_tasks
+vboxuser@ubuntu26:~/Documents$ cd linux_tasks
+vboxuser@ubuntu26:~/Documents/linux_tasks$ mkdir task1
+vboxuser@ubuntu26:~/Documents/linux_tasks$ cd task1
+vboxuser@ubuntu26:~/Documents/linux_tasks/task1$ mkdir lessons exercises temp
+vboxuser@ubuntu26:~/Documents/linux_tasks/task1$ ls
+exercises  lessons  temp
+vboxuser@ubuntu26:~/Documents/linux_tasks/task1$ cd lessons
+vboxuser@ubuntu26:~/Documents/linux_tasks/task1/lessons$ touch lessons1.txt lessons2.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task1/lessons$ ls
+lessons1.txt  lessons2.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task1/lessons$ cd task1
+bash: cd: task1: No such file or directory
+vboxuser@ubuntu26:~/Documents/linux_tasks/task1/lessons$ cd ..
+vboxuser@ubuntu26:~/Documents/linux_tasks/task1$ cd exercises
+vboxuser@ubuntu26:~/Documents/linux_tasks/task1/exercises$ touch exercise1.txt exercise2.txt draft.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task1/exercises$ ls
+draft.txt  exercise1.txt  exercise2.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task1/exercises$ rm draft.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task1/exercises$ ls
+exercise1.txt  exercise2.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task1/exercises$ cd ..
+vboxuser@ubuntu26:~/Documents/linux_tasks/task1$ rmdir temp
+vboxuser@ubuntu26:~/Documents/linux_tasks/task1$ ls
+exercises  lessons
+vboxuser@ubuntu26:~/Documents/linux_tasks/task1$ ls -R
+.:
+exercises  lessons
+
+./exercises:
+exercise1.txt  exercise2.txt
+
+./lessons:
+lessons1.txt  lessons2.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task1$ touch input.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task1$ cd ..
+vboxuser@ubuntu26:~/Documents/linux_tasks$ 
+

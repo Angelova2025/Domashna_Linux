@@ -1,0 +1,110 @@
+vboxuser@ubuntu26:~/Documents/linux_tasks$ mkdir task2
+vboxuser@ubuntu26:~/Documents/linux_tasks$ cd task2
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2$ mkdir work ready backup
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2$ cd work
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2/work$ touch plan.txt draft.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2/work$ nano plan.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2/work$ ls plan.txt
+plan.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2/work$ sort plan.txt
+Biology
+English
+Informatics
+Math
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2/work$ cp -v plan.txt ~/Documents/linux_tasks/task2/backup
+'plan.txt' -> '/home/vboxuser/Documents/linux_tasks/task2/backup/plan.txt'
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2/work$ rn plan.txt week1.txt
+Command 'rn' not found, but can be installed with:
+sudo apt install trn4
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2/work$ help
+GNU bash, version 5.3.9(1)-release (x86_64-pc-linux-gnu)
+These shell commands are defined internally.  Type `help' to see this list.
+Type `help name' to find out more about the function `name'.
+Use `info bash' to find out more about the shell in general.
+Use `man -k' or `info' to find out more about commands not in this list.
+
+A star (*) next to a name means that the command is disabled.
+
+ ! PIPELINE                              history [-c] [-d offset] [n] or hist>
+ job_spec [&]                            if COMMANDS; then COMMANDS; [ elif C>
+ (( expression ))                        jobs [-lnprs] [jobspec ...] or jobs >
+ . [-p path] filename [arguments]        kill [-s sigspec | -n signum | -sigs>
+ :                                       let arg [arg ...]
+ [ arg... ]                              local [option] name[=value] ...
+ [[ expression ]]                        logout [n]
+ alias [-p] [name[=value] ... ]          mapfile [-d delim] [-n count] [-O or>
+ bg [job_spec ...]                       popd [-n] [+N | -N]
+ bind [-lpsvPSVX] [-m keymap] [-f file>  printf [-v var] format [arguments]
+ break [n]                               pushd [-n] [+N | -N | dir]
+ builtin [shell-builtin [arg ...]]       pwd [-LP]
+ caller [expr]                           read [-Eers] [-a array] [-d delim] [>
+ case WORD in [PATTERN [| PATTERN]...)>  readarray [-d delim] [-n count] [-O >
+ cd [-L|[-P [-e]]] [-@] [dir]            readonly [-aAf] [name[=value] ...] o>
+ command [-pVv] command [arg ...]        return [n]
+ compgen [-V varname] [-abcdefgjksuv] >  select NAME [in WORDS ... ;] do COMM>
+ complete [-abcdefgjksuv] [-pr] [-DEI]>  set [-abefhkmnptuvxBCEHPT] [-o optio>
+ compopt [-o|+o option] [-DEI] [name .>  shift [n]
+ continue [n]                            shopt [-pqsu] [-o] [optname ...]
+ coproc [NAME] command [redirections]    source [-p path] filename [argument>
+ declare [-aAfFgiIlnrtux] [name[=value>  suspend [-f]
+ dirs [-clpv] [+N] [-N]                  test [expr]
+ disown [-h] [-ar] [jobspec ... | pid >  time [-p] pipeline
+ echo [-neE] [arg ...]                   times
+ enable [-a] [-dnps] [-f filename] [na>  trap [-Plp] [[action] signal_spec ..>
+ eval [arg ...]                          true
+ exec [-cl] [-a name] [command [argume>  type [-afptP] name [name ...]
+ exit [n]                                typeset [-aAfFgiIlnrtux] name[=value>
+ export [-fn] [name[=value] ...] or ex>  ulimit [-SHabcdefiklmnpqrstuvxPRT] [>
+ false                                   umask [-p] [-S] [mode]
+ fc [-e ename] [-lnr] [first] [last] o>  unalias [-a] name [name ...]
+ fg [job_spec]                           unset [-f] [-v] [-n] [name ...]
+ for NAME [in WORDS ... ] ; do COMMAND>  until COMMANDS; do COMMANDS-2; done
+ for (( exp1; exp2; exp3 )); do COMMAN>  variables - Names and meanings of so>
+ function name { COMMANDS ; } or name >  wait [-fn] [-p var] [id ...]
+ getopts optstring name [arg ...]        while COMMANDS; do COMMANDS-2; done
+ hash [-lr] [-p pathname] [-dt] [name >  { COMMANDS ; }
+ help [-dms] [pattern ...]
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2/work$ mv plan.txt week1.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2/work$ nano week1.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2/work$ cp -v week1.txt ~/Documents/linux_tasks/task2/ready
+'week1.txt' -> '/home/vboxuser/Documents/linux_tasks/task2/ready/week1.txt'
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2/work$ ls
+draft.txt  week1.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2/work$ rm draft.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2/work$ rm work1.txt
+rm: cannot remove 'work1.txt': No such file or directory
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2/work$ ls
+week1.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2/work$ rm week1.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2/work$ ls
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2/work$ cd ..
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2$ rmdir work
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2$ ls -R
+.:
+backup  ready
+
+./backup:
+plan.txt
+
+./ready:
+week1.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2$ sort backup ready
+sort: Is a directory (os error 21)
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2$ sort backup
+sort: Is a directory (os error 21)
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2$ sort ready/week1.txt
+Biology
+English
+History
+Informatics
+Math
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2$ sort backup/plan.txt
+Biology
+English
+Informatics
+Math
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2$ touch input2.txt
+vboxuser@ubuntu26:~/Documents/linux_tasks/task2$ cd ..
+vboxuser@ubuntu26:~/Documents/linux_tasks$ ^C
+vboxuser@ubuntu26:~/Documents/linux_tasks$ 
+
